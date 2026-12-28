@@ -24,14 +24,6 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
   });
 });
 
-chrome.runtime.onInstalled.addListener((details) => {
-  if (details.reason === "install") {
-    chrome.tabs.create({
-      url: "https://buymeatea.in/bytanmay",
-    });
-  }
-});
-
 chrome.webNavigation.onCompleted.addListener((details) => {
   if (details.frameId === 0) {
     chrome.tabs.sendMessage(details.tabId, {

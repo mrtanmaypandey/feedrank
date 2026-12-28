@@ -112,7 +112,9 @@ Contributions, bug reports, and feature requests are welcome!
 
 If you find FeedRank helpful, consider supporting its continued development:
 
-[![Buy Me A Tea](https://img.shields.io/badge/Support-Buy%20Me%20A%20Tea-ffd500?style=for-the-badge&logoColor=black)](https://buymeatea.in/bytanmay)
+<a href="https://carhome.bytanmay.com/#donate"><img src="docs/button-donate.png" height="56" alt="Donate with UPI"></a>
+
+The button opens my UPI ID and its QR code on the website of my other app, Car Home.
 
 ---
 

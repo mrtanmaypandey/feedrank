@@ -800,7 +800,7 @@ async function feature_banner(mode) {
   const SAVE_NOTE = {
     lead: "New:",
     text: " Save and organize posts",
-    url: "https://buymeatea.in/bytanmay",
+    url: "https://carhome.bytanmay.com/#donate",
     cutoff: "2027-01-31"
   };
   const config = {
